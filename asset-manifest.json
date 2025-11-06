@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Frontend_Assignment-/static/css/main.4f34b991.css",
+    "main.js": "/Frontend_Assignment-/static/js/main.ea597978.js",
+    "index.html": "/Frontend_Assignment-/index.html",
+    "main.4f34b991.css.map": "/Frontend_Assignment-/static/css/main.4f34b991.css.map",
+    "main.ea597978.js.map": "/Frontend_Assignment-/static/js/main.ea597978.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f34b991.css",
+    "static/js/main.ea597978.js"
+  ]
+}
